@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset = "utf-8">
+        <meta name = "viewport" content="width=device-width">
+        <title>Productivity Dashboard</title>
+        <link rel = "stylesheet" href = "style.css">
+    </head>
+    <body>
+        <main>
+            <div id = "header">
+            <section>
+                <h1>Hello Safa!</h1>
+                <p id = "streakOutput"></p>
+                <p id = "hrsOutput"></p>
+                <p id = "leetOutput">Leetcode Solved: 0</p>
+            </section>
+            </div>
+            <div id = "cardOne">
+            <section>
+                <h2>THIS WEEK</h2>
+                <p id = "weeklyOutput"></p>
+            </section>
+            </div>
+            <div id = "cardTwo">
+            <section>
+                <h2>PROGRESS</h2>
+                <ul id = "progressDisplay"></ul>
+                <label for="day">Day:</label>
+                <select name = "day" id = "curDay">
+                    <option value = "sunday">Sunday</option>
+                    <option value = "monday">Monday</option>
+                    <option value = "tuesday">Tuesday</option>
+                    <option value = "wednesday">Wednesday</option>
+                    <option value = "thursday">Thursday</option>
+                    <option value = "friday">Friday</option>
+                    <option value = "saturday">Saturday</option>
+                </select>
+
+                <label for="category">Category:</label>
+                <select name = "category" id = "curCategory">
+                    <option value = "leetcode">Leetcode</option>
+                    <option value = "project">Project</option>
+                </select>
+                <div id = "difficultyContainer">
+                <label for="type">Type:</label>
+                <select name = "type" id = "curType">
+                    <option value = "easy">Easy</option>
+                    <option value = "medium">Medium</option>
+                    <option value = "hard">Hard</option>
+                </select>
+                </div>
+                <label for="hourInput">Hrs:</label>
+                <input id = "hourInput" placeholder = "Type Hr/s">
+                <button id = "submitButton">Submit</button>
+            </section>
+            </div>
+            <div id = "cardThree">
+            <section>
+                <h2>GOALS</h2>
+                <ul id = "goalList"></ul>
+                <p id = "goalOutput"></p>
+                <input id = "goalInput" placeholder = "Enter Goal">
+                <button  id = "goalButton">Add Goal!</button>
+            </section>
+            </div>
+            <div id = "cardFour">
+            <section>
+                <h2>YEARLY</h2>
+                <canvas id = "categoryChart"></canvas>
+                <canvas id = "dayChart"></canvas>
+                <canvas id = "leetChart"></canvas>
+                <p>This is where I plan to add pie charts or any suitable chart that shows the distribution of hours of leetcode vs project and distribution of leetcode problems solved (easy, med, hard)</p>
+            </section>
+            </div>
+            <script src = "https://cdn.jsdelivr.net/npm/chart.js"></script>
+            <script src = "script.js"></script>
+        </main>
+    </body>
+</html>

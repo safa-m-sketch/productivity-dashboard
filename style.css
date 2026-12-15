@@ -1,0 +1,100 @@
+main{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    /*keep natural height rather than trying to match height of the tallest one*/
+    align-items: start;
+}
+body{
+    background-color:rgb(16, 16, 65);
+    margin: 15px;
+    color:darksalmon;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+h1{
+    color:antiquewhite;
+    margin: 5px;
+    font-family: serif;
+    font-size: 45px;
+}
+section{
+    background-color:rgb(74, 102, 153);
+    border-radius: 14px;
+    margin-bottom: 20px;
+    padding: 15px;
+}
+
+h2{
+    padding: 5px;
+    color:antiquewhite;
+}
+
+input{
+    margin: 7px;
+}
+
+#header, #cardOne, #cardTwo, #cardThree, #cardFour{
+    /*border:dashed rgb(74, 102, 153);*/
+    border: 1px solid rgba(255,218,185,0.35);
+    padding: 18px;
+    border-radius: 14px;
+    margin: 0;
+    background-color: peachpuff ;
+    min-width: 0;
+}
+button{
+    background-color:peachpuff;
+    color:rgb(160, 75, 30);
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border: 1px solid rgb(211, 99, 18);
+    border-radius: 7px;
+    padding: 7px 12px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+button:hover{
+    background-color:rgb(202, 173, 148);
+    /*moves the button up by 2 pixels when hovered over */
+    transform: translateY(-2px);
+}
+select, input {
+    background-color: rgb(255, 248, 240);
+    margin: 7px;
+    padding: 8px;
+    border: 1px solid rgb(180, 150, 130);
+    border-radius: 6px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, sans-serif;
+    color: rgb(35, 39, 65);
+    transition: all 0.15s ease;
+}
+
+select:hover, input:hover {
+    background-color: rgb(255, 235, 215);
+}
+p, label{
+    margin-left: 10px;
+}
+.deleteButton, .deleteButton2{
+    margin: 5px;
+    border-radius: 7px;
+}
+canvas {
+    margin-top: 15px;
+    /*prevents overflow*/
+    max-width: 100%;
+}
+#header{
+    /*grid has 3 vertical lines. 1 starts at first col, line 2 separates the cols, 3 ends the second col. this says to stretch across both*/
+    grid-column: 1/3;
+}
+/*if this width or more narrow implements rules*/
+@media (max-width: 700px) {
+    main {
+        /*two cols to one*/
+        grid-template-columns: 1fr;
+    }
+    /*header return to normal placement*/
+    #header {
+        grid-column: auto;
+    }
+}
