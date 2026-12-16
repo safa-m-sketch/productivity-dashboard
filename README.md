@@ -16,4 +16,5 @@ A productivity dashboard built with HTML, CSS, and JavaScript to track coding ac
 - Chart.js
 - Browser localStorage
   ## Live Demo
-  [View Productivity Dashboard](https://safa-m-sketch.github.io/productivity-dashboard/)
+  [YouTube Demonstration](https://youtu.be/nA1Vb1ebH7E)
+  [Try it Yourself!](https://safa-m-sketch.github.io/productivity-dashboard/)
